@@ -64,4 +64,4 @@ if st.button("🔍 Scan Link"):
         st.info("Kripya pehle upar box mein koi link paste karein.")
 
 st.divider()
-.caption("Developed by Mohd Sakil)
+
