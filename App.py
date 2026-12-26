@@ -130,4 +130,4 @@ if st.button("🔍 Scan Link"):
         st.info("Kripya pehle upar box mein koi link paste karein.")
 
 st.divider()
-st.caption("Developed for Indian 
+"Developed for Indian Army  
