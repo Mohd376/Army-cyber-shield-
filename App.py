@@ -129,5 +129,5 @@ if st.button("🔍 Scan Link"):
     else:
         st.info("Kripya pehle upar box mein koi link paste karein.")
 
-st.divider()
-"Developed for Indian Army  
+st.divider( 
+jai hind 
